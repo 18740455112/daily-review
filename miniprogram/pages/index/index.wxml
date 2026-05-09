@@ -1,0 +1,46 @@
+<view class="container">
+  <!-- 顶部日期 -->
+  <view class="date-header">
+    <text class="date-text">{{dateCN}}</text>
+  </view>
+
+  <!-- 今日复盘卡片 -->
+  <view class="card today-card">
+    <block wx:if="{{todayReview}}">
+      <view class="status-label">今日已复盘</view>
+      <view class="status-score">{{todayReview.score}} / 10</view>
+    </block>
+    <block wx:else>
+      <view class="status-label">今天还没有复盘哦</view>
+    </block>
+    <button class="btn-primary" style="margin-top: 20rpx;" bindtap="goToday">
+      {{todayReview ? '查看今日复盘' : '开始今日复盘'}}
+    </button>
+  </view>
+
+  <!-- 最近复盘 -->
+  <view class="section-title">最近复盘</view>
+  <block wx:if="{{recentReviews.length === 0}}">
+    <view class="empty-tip">暂无复盘记录</view>
+  </block>
+  <block wx:else>
+    <view
+      wx:for="{{recentReviews}}"
+      wx:key="_id"
+      class="card review-card"
+      bindtap="goDetail"
+      data-id="{{item._id}}"
+    >
+      <view class="review-top">
+        <text class="review-date">{{item.date}}</text>
+        <text class="review-stars">{{item.starDisplay}}</text>
+      </view>
+      <view class="review-summary" wx:if="{{item.gainSummary}}">{{item.gainSummary}}</view>
+    </view>
+  </block>
+
+  <!-- 历史入口 -->
+  <view class="bottom-actions">
+    <button class="btn-secondary" bindtap="goHistory">查看全部复盘</button>
+  </view>
+</view>

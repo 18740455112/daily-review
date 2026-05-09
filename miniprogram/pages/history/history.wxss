@@ -1,0 +1,28 @@
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+
+.card-date {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.card-score {
+  font-size: 26rpx;
+  color: #f0a030;
+  letter-spacing: 2rpx;
+}
+
+.card-body {
+  margin-top: 8rpx;
+}
+
+.card-gain {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.6;
+}

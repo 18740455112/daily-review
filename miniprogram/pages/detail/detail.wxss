@@ -1,0 +1,81 @@
+/* 详情行 */
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+}
+
+.detail-row + .detail-row {
+  border-top: 1rpx solid #f0f0f0;
+}
+
+.detail-label {
+  font-size: 28rpx;
+  color: #888;
+  flex-shrink: 0;
+  margin-right: 24rpx;
+}
+
+.detail-value {
+  font-size: 28rpx;
+  color: #333;
+  text-align: right;
+  word-break: break-all;
+}
+
+/* 星星评分 */
+.stars {
+  color: #f39c12;
+  font-size: 32rpx;
+  letter-spacing: 4rpx;
+}
+
+/* 内容块 */
+.detail-block {
+  padding: 16rpx 0;
+}
+
+.detail-block + .detail-block {
+  border-top: 1rpx solid #f0f0f0;
+}
+
+.detail-block .detail-label {
+  display: block;
+  margin-bottom: 8rpx;
+  margin-right: 0;
+}
+
+.detail-text {
+  display: block;
+  font-size: 30rpx;
+  color: #333;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.detail-text.highlight {
+  color: #07c160;
+  font-weight: 500;
+}
+
+/* 元信息卡片 */
+.meta-card {
+  padding: 20rpx 30rpx;
+  text-align: center;
+  background: #fafafa;
+}
+
+.meta-text {
+  font-size: 24rpx;
+  color: #bbb;
+}
+
+/* 按钮区域 */
+.actions {
+  margin-top: 32rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}

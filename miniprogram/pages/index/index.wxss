@@ -1,0 +1,67 @@
+.date-header {
+  text-align: center;
+  padding: 40rpx 0 20rpx;
+}
+
+.date-text {
+  font-size: 36rpx;
+  color: #333;
+  font-weight: 500;
+}
+
+.today-card {
+  text-align: center;
+}
+
+.status-label {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.status-score {
+  font-size: 40rpx;
+  color: #07c160;
+  font-weight: bold;
+  margin-top: 8rpx;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+  margin: 30rpx 0 16rpx;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.review-date {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.review-stars {
+  font-size: 24rpx;
+  color: #f0c040;
+  letter-spacing: 2rpx;
+}
+
+.review-summary {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.6;
+}
+
+.bottom-actions {
+  margin-top: 40rpx;
+  padding-bottom: 40rpx;
+}

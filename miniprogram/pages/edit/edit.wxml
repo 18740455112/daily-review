@@ -1,0 +1,85 @@
+<view class="container">
+  <view class="card">
+    <view class="form-group">
+      <view class="form-label">今日完成了什么<text class="required">*</text></view>
+      <textarea
+        class="form-textarea"
+        placeholder="请填写今天完成的事情..."
+        value="{{completed}}"
+        data-field="completed"
+        bindinput="onInput"
+        maxlength="1000"
+        auto-height
+      />
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="form-group">
+      <view class="form-label">今日最大的收获<text class="required">*</text></view>
+      <textarea
+        class="form-textarea"
+        placeholder="请填写今天最大的收获..."
+        value="{{gain}}"
+        data-field="gain"
+        bindinput="onInput"
+        maxlength="500"
+        auto-height
+      />
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="form-group">
+      <view class="form-label">今日遇到的问题<text class="required">*</text></view>
+      <textarea
+        class="form-textarea"
+        placeholder="请填写今天遇到的问题..."
+        value="{{problem}}"
+        data-field="problem"
+        bindinput="onInput"
+        maxlength="500"
+        auto-height
+      />
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="form-group">
+      <view class="form-label">明天最重要的一件事<text class="required">*</text></view>
+      <textarea
+        class="form-textarea"
+        placeholder="请填写明天最重要的一件事..."
+        value="{{tomorrowFocus}}"
+        data-field="tomorrowFocus"
+        bindinput="onInput"
+        maxlength="300"
+        auto-height
+      />
+    </view>
+  </view>
+
+  <!-- 星星评分 -->
+  <view class="card">
+    <view class="form-label">
+      今日评分<text class="required">*</text>
+      <text class="score-text">{{score > 0 ? score + ' 分' : '请选择'}}</text>
+    </view>
+    <view class="stars-row">
+      <view
+        wx:for="{{stars}}"
+        wx:key="index"
+        class="star {{item === 1 ? 'active' : ''}}"
+        data-index="{{index}}"
+        bindtap="onStarTap"
+      >{{item === 1 ? '★' : '☆'}}</view>
+    </view>
+  </view>
+
+  <!-- 操作按钮 -->
+  <view class="btn-area">
+    <button class="btn-primary" bindtap="onSave">保存</button>
+    <view class="btn-gap"></view>
+    <button class="btn-cancel" bindtap="onCancel">取消</button>
+  </view>
+</view>

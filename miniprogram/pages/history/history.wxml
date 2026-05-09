@@ -1,0 +1,17 @@
+<view class="container">
+  <!-- 空状态 -->
+  <view wx:if="{{!loading && list.length === 0}}" class="empty-tip">
+    暂无复盘记录
+  </view>
+
+  <!-- 列表 -->
+  <view wx:for="{{list}}" wx:key="_id" class="card" bindtap="goDetail" data-id="{{item._id}}">
+    <view class="card-header">
+      <text class="card-date">{{item.date}}</text>
+      <text class="card-score">{{item.starDisplay}}</text>
+    </view>
+    <view wx:if="{{item.gainExcerpt}}" class="card-body">
+      <text class="card-gain">{{item.gainExcerpt}}</text>
+    </view>
+  </view>
+</view>

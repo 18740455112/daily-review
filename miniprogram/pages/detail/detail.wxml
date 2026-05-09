@@ -1,0 +1,53 @@
+<view class="container">
+  <!-- 加载中 -->
+  <view wx:if="{{loading}}" class="empty-tip">加载中...</view>
+
+  <!-- 加载失败 -->
+  <view wx:elif="{{error}}" class="empty-tip">加载失败，请返回重试</view>
+
+  <!-- 详情内容 -->
+  <block wx:else>
+    <!-- 基础信息 -->
+    <view class="card">
+      <view class="detail-row">
+        <text class="detail-label">日期</text>
+        <text class="detail-value">{{review.date}}</text>
+      </view>
+      <view class="detail-row">
+        <text class="detail-label">今日评分</text>
+        <text class="detail-value stars">{{stars}}</text>
+      </view>
+    </view>
+
+    <!-- 详情内容 -->
+    <view class="card">
+      <view class="detail-block">
+        <text class="detail-label">今日完成了什么</text>
+        <text class="detail-text">{{review.completed}}</text>
+      </view>
+      <view class="detail-block">
+        <text class="detail-label">今日最大的收获</text>
+        <text class="detail-text">{{review.gain}}</text>
+      </view>
+      <view class="detail-block">
+        <text class="detail-label">今日遇到的问题</text>
+        <text class="detail-text">{{review.problem}}</text>
+      </view>
+      <view class="detail-block">
+        <text class="detail-label">明天最重要的一件事</text>
+        <text class="detail-text highlight">{{review.tomorrowFocus}}</text>
+      </view>
+    </view>
+
+    <!-- 更新时间 -->
+    <view class="card meta-card">
+      <text class="meta-text">最后更新于 {{updateTimeFormatted}}</text>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="actions">
+      <button class="btn-primary" bindtap="onEdit">编辑</button>
+      <button class="btn-danger" bindtap="onDelete">删除</button>
+    </view>
+  </block>
+</view>
